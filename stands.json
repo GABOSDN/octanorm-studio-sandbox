@@ -1,0 +1,1386 @@
+[
+  {
+    "ubi": "S-102",
+    "estado": "Ocupado",
+    "nombreComercial": "Cooperativa Pangoa",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2X3",
+    "anchoM": 2,
+    "fondoM": 3,
+    "frentes": "3 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 2,
+      "y": 3,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-103",
+    "estado": "Ocupado",
+    "nombreComercial": "Cacao del VRAEM",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2X3",
+    "anchoM": 2,
+    "fondoM": 3,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 2,
+      "y": 6,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-108",
+    "estado": "Ocupado",
+    "nombreComercial": "Chocolate Amazónico",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2X3",
+    "anchoM": 2,
+    "fondoM": 3,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 2,
+      "y": 9,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-109",
+    "estado": "Ocupado",
+    "nombreComercial": "Mishky Cacao",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2X3",
+    "anchoM": 2,
+    "fondoM": 3,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 2,
+      "y": 12,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-110",
+    "estado": "Ocupado",
+    "nombreComercial": "Kakao Perú",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2X3",
+    "anchoM": 2,
+    "fondoM": 3,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 2,
+      "y": 15,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-111",
+    "estado": "Ocupado",
+    "nombreComercial": "Cacao de Origen",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2X3",
+    "anchoM": 2,
+    "fondoM": 3,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 2,
+      "y": 18,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-112",
+    "estado": "Ocupado",
+    "nombreComercial": "Chocolates Quma",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2X3",
+    "anchoM": 2,
+    "fondoM": 3,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 2,
+      "y": 21,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-113",
+    "estado": "Ocupado",
+    "nombreComercial": "Valle del Cacao",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2X3",
+    "anchoM": 2,
+    "fondoM": 3,
+    "frentes": "3 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 2,
+      "y": 24,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-104",
+    "estado": "Disponible",
+    "nombreComercial": "",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "3X2",
+    "anchoM": 3,
+    "fondoM": 2,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 9,
+      "y": 8,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-105",
+    "estado": "Disponible",
+    "nombreComercial": "",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "3X2",
+    "anchoM": 3,
+    "fondoM": 2,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 12,
+      "y": 8,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-106",
+    "estado": "Disponible",
+    "nombreComercial": "",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "3X2",
+    "anchoM": 3,
+    "fondoM": 2,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 9,
+      "y": 10,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "S-107",
+    "estado": "Disponible",
+    "nombreComercial": "",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "3X2",
+    "anchoM": 3,
+    "fondoM": 2,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 12,
+      "y": 10,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "C-201",
+    "estado": "Bloqueado Ventas",
+    "nombreComercial": "Reserva Asociación",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2.5X2",
+    "anchoM": 2.5,
+    "fondoM": 2,
+    "frentes": "3 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 8,
+      "y": 19,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 0.5,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 0.5,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "C-202",
+    "estado": "Disponible",
+    "nombreComercial": "",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2.5X2",
+    "anchoM": 2.5,
+    "fondoM": 2,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 10.5,
+      "y": 19,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 0.5,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 0.5,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "C-203",
+    "estado": "Disponible",
+    "nombreComercial": "",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2.5X2",
+    "anchoM": 2.5,
+    "fondoM": 2,
+    "frentes": "2 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 13,
+      "y": 19,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 0.5,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 0.5,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "C-204",
+    "estado": "Disponible",
+    "nombreComercial": "",
+    "categoria": "Cacao",
+    "tipo": "Stand",
+    "tamano": "2.5X2",
+    "anchoM": 2.5,
+    "fondoM": 2,
+    "frentes": "3 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 15.5,
+      "y": 19,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 0.5,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 0.5,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "P"
+          },
+          {
+            "len": 1,
+            "type": "P"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "G-301",
+    "estado": "Ocupado",
+    "nombreComercial": "Sabores del Cacao",
+    "categoria": "Gastronomía",
+    "tipo": "Stand",
+    "tamano": "5X3",
+    "anchoM": 5,
+    "fondoM": 3,
+    "frentes": "4 FRENTES",
+    "friso": "",
+    "estructura": true,
+    "estructuraMeta": {
+      "x": 23,
+      "y": 5,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "B+F"
+          },
+          {
+            "len": 1,
+            "type": "B"
+          },
+          {
+            "len": 1,
+            "type": "B+F"
+          },
+          {
+            "len": 1,
+            "type": "B"
+          },
+          {
+            "len": 1,
+            "type": "B+F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  },
+  {
+    "ubi": "I-401",
+    "estado": "Reservado Institucional",
+    "nombreComercial": "Ministerio de Desarrollo Agrario",
+    "categoria": "Institucional",
+    "tipo": "Isla",
+    "tamano": "7X6",
+    "anchoM": 7,
+    "fondoM": 6,
+    "frentes": "4 FRENTES",
+    "friso": "",
+    "estructura": false,
+    "estructuraMeta": {
+      "x": 21,
+      "y": 16,
+      "rotacion": 0
+    },
+    "octanorm": {
+      "sides": {
+        "N": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "E": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "S": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ],
+        "W": [
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          },
+          {
+            "len": 1,
+            "type": "F"
+          }
+        ]
+      },
+      "internal": [],
+      "reverse": {}
+    }
+  }
+]

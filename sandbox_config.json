@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "pxPorMetro": 50,
+  "widthPx": 1600,
+  "heightPx": 1600,
+  "base": null,
+  "demo": true,
+  "obstacles": [
+    {
+      "name": "Columna 01",
+      "points": [
+        {
+          "x": 17,
+          "y": 11
+        },
+        {
+          "x": 17.6,
+          "y": 11
+        },
+        {
+          "x": 17.6,
+          "y": 11.6
+        },
+        {
+          "x": 17,
+          "y": 11.6
+        }
+      ]
+    }
+  ]
+}
